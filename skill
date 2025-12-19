@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: sans-serif; background: #f0f0f0; display: flex; flex-direction: column; align-items: center; }
+        /* Flexbox Layout */
+        .gallery { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; padding: 20px; }
+        .card { background: white; width: 250px; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        img { width: 100%; height: 150px; object-fit: cover; }
+        .info { padding: 15px; } /* Padding: Space inside the card */
+        .card { margin: 10px; }  /* Margin: Space between cards */
+        
+        /* Media Query for Mobile */
+        @media (max-width: 600px) { .gallery { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <header><h1>Travel Blog</h1></header>
+    <main class="gallery">
+        <article class="card">
+            <img src="https://picsum.photos/250/150?random=1" alt="Mountain landscape">
+            <div class="info">
+                <h2>The Alps</h2>
+                <p>Beautiful snowy peaks and hiking trails.</p>
+            </div>
+        </article>
+        <article class="card">
+            <img src="https://picsum.photos/250/150?random=2" alt="Tropical beach">
+            <div class="info">
+                <h2>Bali</h2>
+                <p>Tropical paradise with crystal clear water.</p>
+            </div>
+        </article>
+    </main>
+</body>
+</html>
